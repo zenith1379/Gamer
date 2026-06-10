@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+*.log
+.DS_Store
+Thumbs.db
+
+# Temporary patch and migration helpers
+apply_patch.py
+fix*.py
+fix*.js
+update_topics.py
+
+# Flutter generated output
+mobile_calculator/.dart_tool/
+mobile_calculator/.flutter-plugins
+mobile_calculator/.flutter-plugins-dependencies
+mobile_calculator/build/
+mobile_calculator/.packages

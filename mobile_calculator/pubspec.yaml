@@ -1,0 +1,27 @@
+name: mobile_calculator
+description: Mental Math Mastery - Luyện tính nhẩm, phản xạ & nghe hiểu
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.7.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  google_fonts: ^6.2.1
+  flutter_tts: ^4.2.0
+  speech_to_text: ^7.0.0
+  just_audio: ^0.9.43
+  file_picker: ^8.1.7
+  audioplayers: ^6.1.0
+  shared_preferences: ^2.3.5
+  flutter_animate: ^4.5.2
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^5.0.0
+
+flutter:
+  uses-material-design: true
